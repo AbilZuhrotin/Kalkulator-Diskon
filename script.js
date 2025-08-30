@@ -6,6 +6,6 @@ function hitungDiskon(){
   let hitungDiskon = (inputDiskon/100)*inputHarga;
   let hargaDiskon = inputHarga - hitungDiskon;
   
-  document.getElementById('hasil').innerHTML = "Harga setelah didiskon adalah Rp " + hargaDiskon;
-  document.getElementById('setelahDiskon').innerHTML = "Diskon yg kamu dapat sebesar Rp " + hitungDiskon;
+  document.getElementById('hasil').innerHTML = "Harga yg dibayar Rp " + hargaDiskon;
+  document.getElementById('setelahDiskon').innerHTML = "Diskon yg kamu didapat Rp " + hitungDiskon;
 }

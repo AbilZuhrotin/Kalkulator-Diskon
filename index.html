@@ -15,18 +15,22 @@
         <h2>Kalkulator Diskon</h2>
         <p>Membantu kamu untuk menghitung diskon yang ingin kamu beli</p>
     </div>
-    <form>
-        <label for="">Masukan harga barang</label>
-        <input type="number" name="" id="harga" value="" />
-        <br />
-        <label for="">Masukan diskon</label>
-        <input type="number" name="" id="diskon" value="" />
-        <br />
-        <button type="button" onclick="hitungDiskon()">Hitung Diskon</button>
-    </form>
-    <div class="result">
-        <p id="setelahDiskon"></p>
-        <p id="hasil"></p>
+    <div class="input-output">
+        <form>
+            <h4>Masukan Harga Barang & Diskon</h4>
+            <label for="">Masukan harga barang</label>
+            <input type="number" name="" id="harga" value="" />
+            <br />
+            <label for="">Masukan diskon</label>
+            <input type="number" name="" id="diskon" value="" />
+            <br />
+            <button type="button" onclick="hitungDiskon()">Hitung Diskon</button>
+        </form>
+        <div class="result">
+            <h4>Diskon yang Kamu dapatkan</h4>
+            <p id="setelahDiskon"></p>
+            <p id="hasil"></p>
+        </div>
     </div>
     <script src="script.js"></script>
 </body>
